@@ -1,43 +1,21 @@
-
-<h1 align="center">Subhranil Sahu</h1>
-
-<h3 align="center">
-  B.Tech Artificial Intelligence @ Zenith School of AI
-</h3>
-
 <p align="center">
-  less talk, more commits.
+  <img src="assets/card.svg" width="100%" alt="Subhranil Sahu. B.Tech Artificial Intelligence @ Zenith School of AI. less talk, more commits. Stack: Python, TypeScript, JavaScript, HTML, CSS, React, Three.js, Tailwind CSS, Supabase, Git.">
 </p>
 
-<hr>
-
-### Who I Am
-
-Just a curious mind exploring code, technology and new ideas.  
-Building things, breaking things, figuring things out.
-
-<hr>
-
-### Tech Stack
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode" />
+  Just a curious mind exploring code, technology and new ideas.
+  <br>
+  Building things, breaking things, figuring things out.
 </p>
 
-<hr>
+<p align="center">
+  <a href="https://my-portfolio-five-pi-55.vercel.app">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/subhranil.sahu">Instagram</a> &nbsp;·&nbsp;
+  <a href="https://twitter.com/subhuexe">X</a> &nbsp;·&nbsp;
+  <a href="https://codeforces.com/profile/subhuuuuuuxd">Codeforces</a> &nbsp;·&nbsp;
+  <a href="mailto:subhronil958@gmail.com">Email</a>
+</p>
 
-### Get in Touch
-
-Instagram | <a href="https://instagram.com/subhranil.sahu">subhranil.sahu</a>
-
-Twitter / X | <a href="https://twitter.com/subhuexe">@subhuexe</a>
-
-GitHub | <a href="https://github.com/subhranilsahu">subhranilsahu</a>
-
-Codeforces | <a href="https://codeforces.com/profile/subhuuuuuuxd">subhuuuuuuxd</a>
-
-Email | <a href="mailto:subhronil958@gmail.com">subhronil958@gmail.com</a>
-
-<hr>
-
-<font color="grey">Simplicity is not the absence of complexity, but the result of understanding it.</font>
+<p align="center">
+  <sub>Simplicity is not the absence of complexity, but the result of understanding it.</sub>
+</p>
