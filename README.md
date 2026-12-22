@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/card.svg" width="100%" alt="Subhranil Sahu. B.Tech Artificial Intelligence @ Zenith School of AI. less talk, more commits. Stack: Python, TypeScript, JavaScript, HTML, CSS, React, Three.js, Tailwind CSS, Supabase, Git.">
+  <img src="assets/card.svg" width="100%" alt="Subhranil Sahu. B.Tech Artificial Intelligence ~ Zenith School of AI. less talk, more commits. Stack: Python, JavaScript, HTML, CSS, Supabase, Git.">
 </p>
 
 <p align="center">
